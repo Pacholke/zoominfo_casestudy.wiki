@@ -77,4 +77,4 @@ others, on a scale from 0 to 10
 - SMB - Small Business
 - MM - Mid Market
 - ENT - Enterprise
-[Data Analysis Case Study Prompt.pdf](https://github.com/user-attachments/files/24065260/Data.Analysis.Case.Study.Prompt.pdf)
+downloadable PDF [Data Analysis Case Study Prompt.pdf](https://github.com/user-attachments/files/24065260/Data.Analysis.Case.Study.Prompt.pdf)
